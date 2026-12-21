@@ -176,7 +176,7 @@ figcaption {
 }
 
 #top-drawer:hover {
-    transform: translateY(-165px);
+    transform: translateY(-230px);
 }
 
 #left-drawer {
@@ -214,5 +214,5 @@ figcaption {
 }
 
 #bottom-drawer:hover {
-    transform: translateY(135px);
+    transform: translateY(230px);
 }
