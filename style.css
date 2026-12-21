@@ -171,12 +171,11 @@ figcaption {
     top: -24px;
     left: 80px;
     width: 300px;
-    height: 185px;
     padding-top: 30px;
 }
 
 #top-drawer:hover {
-    transform: translateY(-230px);
+    transform: translateY(calc(-100% + 24px));
 }
 
 #left-drawer {
@@ -209,10 +208,9 @@ figcaption {
     bottom: -24px;
     left: 80px;
     width: 300px;
-    height: 185px;
     padding-bottom: 30px;
 }
 
 #bottom-drawer:hover {
-    transform: translateY(230px);
+    transform: translateY(calc(100% - 24px));
 }
